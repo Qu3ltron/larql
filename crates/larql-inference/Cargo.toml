@@ -71,7 +71,7 @@ futures = "0.3"
 
 # WASM expert registry
 wasmtime = { version = "29", default-features = false, features = ["cranelift", "runtime"] }
-wasmtime-wasi = "29"
+wasmtime-wasi = "36"
 anyhow = "1"
 
 
